@@ -1,12 +1,16 @@
 This page contains a list of functional (FR) and non-functional (NFR) requirements for Weather Wise. 🔧
 
-### Milestone 1
+### [Milestone 1](https://github.com/danielvdh24/weather-wise/milestone/1?closed=1)
 API Connection
-* The system shall be able to retrieve weather data from the OpenWeatherMap API.
-* The system shall be able to handle error cases.
-* The system shall allow users to search for weather data for a specific location.
+* Retrieve weather data from OpenWeatherMap API
+* Create connection with API to receive JSON data, format data into Strings, and handle error cases
+* Parse JSON formatted data into Strings
 
-### Milestone 2
-GUI Development
-* The system shall be visually appealing.
-* The system shall display the weather data in a clear and understandable format.
+### [Milestone 2](https://github.com/danielvdh24/weather-wise/milestone/2?closed=1)
+Feature Expansion
+* Handle illegal character input
+* Create functionality to search by City
+
+### [Milestone 3](https://github.com/danielvdh24/weather-wise/milestone/3?closed=1)
+GUI Enhancement
+* Improve GUI and format project
