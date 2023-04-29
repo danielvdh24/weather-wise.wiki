@@ -3,7 +3,7 @@
 Weather Wise is a program designed to be lightweight and user-friendly. With a purpose of showcasing my technical knowledge by developing a small program that interacts with the [OpenWeatherMap API](https://openweathermap.org/api). 
 
 ## Requirements
-This section contains a list of functional (FR) and non-functional (NFR) requirements for Weather Wise. 🔧
+This section contains a list of functional and non-functional requirements for Weather Wise. 🔧
 
 ### [Milestone 1](https://github.com/danielvdh24/weather-wise/milestone/1?closed=1)
 API Connection
