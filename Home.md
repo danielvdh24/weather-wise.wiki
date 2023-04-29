@@ -13,8 +13,8 @@ API Connection
 
 ### [Milestone 2](https://github.com/danielvdh24/weather-wise/milestone/2?closed=1)
 Feature Expansion
-* Handle illegal character input
 * Create functionality to search by City and Geolocation
+* Handle illegal character input
 
 ### [Milestone 3](https://github.com/danielvdh24/weather-wise/milestone/3?closed=1)
 GUI Enhancement
